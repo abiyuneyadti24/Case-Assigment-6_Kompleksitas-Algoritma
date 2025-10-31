@@ -1,0 +1,18 @@
+Perbedaan Proses Merge Sort vs. Quick Sort
+Keduanya adalah algoritma Divide and Conquer, namun cara mereka membagi dan menggabungkan masalah sangat berbeda.
+
+Inti perbedaannya:
+
+Merge Sort melakukan pekerjaan utamanya saat menggabungkan (Combine/Merge).
+
+Quick Sort melakukan pekerjaan utamanya saat membagi (Divide/Partition).
+
+Merge Sort
+- Bagi (Divide): Sangat sederhana. Selalu membelah daftar menjadi dua bagian yang sama besar dari tengah, tanpa peduli nilainya.
+- Taklukkan (Conquer): Mengurutkan sub-daftar kiri dan kanan secara rekursif.
+- Gabung (Combine): Ini adalah pekerjaan utama. Algoritma ini mengambil dua sub-daftar yang sudah terurut dan dengan cermat menggabungkannya satu per satu untuk membuat satu daftar baru yang lebih besar dan terurut.
+
+Quick Sort
+- Bagi (Divide): Ini adalah pekerjaan utama. Algoritma ini memilih satu elemen (disebut pivot), kemudian memindahkan semua elemen yang lebih kecil ke "kiri" pivot dan semua yang lebih besar ke "kanan" pivot. Langkah ini disebut partisi.
+- Taklukkan (Conquer): Mengurutkan sub-daftar "kiri" dan "kanan" secara rekursif.
+- Gabung (Combine): Sangat sederhana. Karena sub-daftar sudah dipartisi, proses "menggabungkan" hanyalah menempelkan (konkatenasi) hasil kiri_terurut + pivot + kanan_terurut.
